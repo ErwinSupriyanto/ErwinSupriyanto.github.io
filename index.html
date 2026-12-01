@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Erwin Supriyanto | Head of IT / IT Manager</title>
+  <meta name="description" content="Erwin Supriyanto, Head of IT and IT Manager with 10+ years in software development, network security, cloud infrastructure and team leadership.">
+  <style>
+    :root {
+      --bg: #fafaf7;
+      --surface: #ffffff;
+      --text: #1d1d1f;
+      --muted: #5f6368;
+      --accent: #0b6e4f;
+      --accent-soft: #e6f2ee;
+      --border: #e4e4df;
+      color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #121414;
+        --surface: #1c1f1f;
+        --text: #ecebe6;
+        --muted: #a3a6a3;
+        --accent: #6fd3ae;
+        --accent-soft: #1f2e2a;
+        --border: #2c3130;
+        color-scheme: dark;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 1.25rem; }
+    header.hero { padding: 4rem 0 2.5rem; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 2.8rem); letter-spacing: -0.02em; }
+    .hero .role { font-size: 1.15rem; color: var(--accent); font-weight: 600; margin-top: 0.25rem; }
+    .hero .summary { margin-top: 1.25rem; max-width: 60ch; color: var(--muted); }
+    .links { margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+    .links a {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+    .links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+    section { padding: 2rem 0; border-top: 1px solid var(--border); }
+    h2 {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+      font-weight: 700;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.4rem;
+      margin-bottom: 1rem;
+    }
+    .card h3 { font-size: 1.05rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-top: 0.15rem; }
+    .card ul { margin-top: 0.6rem; padding-left: 1.1rem; }
+    .card li { margin-bottom: 0.3rem; font-size: 0.95rem; }
+    .projects { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .projects .card { margin-bottom: 0; }
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 0.15rem 0.55rem;
+      border-radius: 6px;
+      margin-top: 0.6rem;
+      margin-right: 0.3rem;
+    }
+    .skills { display: grid; gap: 0.9rem; }
+    .skill-row { display: grid; grid-template-columns: 160px 1fr; gap: 0.75rem; font-size: 0.95rem; }
+    .skill-row strong { color: var(--muted); font-weight: 600; }
+    .edu-item { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; }
+    footer { padding: 2.5rem 0 3rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+    @media (max-width: 560px) {
+      .skill-row { grid-template-columns: 1fr; gap: 0.2rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <header class="hero">
+      <h1>Erwin Supriyanto</h1>
+      <p class="role">Head of IT / IT Manager</p>
+      <p class="summary">
+        Information technology leader with 10+ years of experience in software development,
+        network security, cloud and dedicated server infrastructure, and team leadership.
+        I currently lead 10 people across three divisions and manage four major systems
+        serving more than 1,000 active users, all within a tight infrastructure budget.
+        Open to remote roles.
+      </p>
+      <div class="links">
+        <a href="mailto:erwinsupriyanto68@gmail.com">Email</a>
+        <a href="tel:+6285695679857">+62 856 9567 9857</a>
+        <a href="https://erwinsupriyanto.github.io/" target="_blank" rel="noopener">Personal site</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <section id="projects">
+      <h2>Key Projects</h2>
+      <div class="projects">
+        <div class="card">
+          <h3>SIMKARI</h3>
+          <p class="meta">PT. Murfa Surya Mahardika</p>
+          <p style="margin-top:0.6rem;font-size:0.95rem;">An application built in Yii2 for the Attorney General's Office (Kejagung).</p>
+          <span class="tag">Yii2</span><span class="tag">PHP</span>
+        </div>
+        <div class="card">
+          <h3>JTracker</h3>
+          <p class="meta">PT. Jadin Pratama</p>
+          <p style="margin-top:0.6rem;font-size:0.95rem;">A job portal that assigns couriers to deliver replacement units and repair EDC machines.</p>
+          <span class="tag">Job Portal</span><span class="tag">Logistics</span>
+        </div>
+        <div class="card">
+          <h3>Bebo Games</h3>
+          <p class="meta">PT. Sumber Berkat Sempurna</p>
+          <p style="margin-top:0.6rem;font-size:0.95rem;">An Android app published on Google Play.</p>
+          <span class="tag">Android</span><span class="tag">Google Play</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="card">
+        <h3>Head of IT / IT Manager</h3>
+        <p class="meta">PT. Sumber Berkat Sempurna &middot; February 2024 – Present</p>
+        <ul>
+          <li>Lead three divisions: IT (4 people), GPS administration (3) and social media (3).</li>
+          <li>Responsible for four major internal systems with more than 1,000 active users.</li>
+          <li>Manage hosting and VPS infrastructure within an annual budget under IDR 12 million.</li>
+          <li>Set the company's data security and cloud infrastructure approach.</li>
+          <li>Coordinate digitalization of business processes between departments.</li>
+          <li>Built BTracker (GPS tracking dashboard), Finance Otomedia, eiges.co.id, bebo.co.id, a WhatsApp bot using BullMQ, a barcode feature for Bebo, and a YOLO computer vision system for CCTV.</li>
+          <li>Publish Android apps to Google Play using AAB builds, CI/CD and webhooks, including Billboard Otomedia, Bebo Warung, Bebo Games, Bebo Mobil and Bebo Angkot.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>IT Team Lead</h3>
+        <p class="meta">PT. Jadin Pratama &middot; March 2022 – January 2024</p>
+        <ul>
+          <li>Led the IT team in building and maintaining internal systems.</li>
+          <li>Ran both cloud and dedicated server infrastructure and defined its security practices.</li>
+          <li>Worked with other departments to move manual business processes into internal applications.</li>
+          <li>Built Jadin Tracker and JTracker, a job portal for courier assignment and EDC repair.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Web Developer</h3>
+        <p class="meta">PT. Baezeni Digital Service &middot; March 2019 – April 2022</p>
+        <ul>
+          <li>Fixed bugs and added features to the BDSAMFERDSEL e-commerce application.</li>
+          <li>Integrated applications with Microsoft Azure and AWS S3.</li>
+          <li>Wrote Python backend scripts to optimize and compress product images and built Python and Selenium scrapers.</li>
+          <li>Developed client websites including bdsamferdsel.no and phenikaauni.edu.vn/en.</li>
+          <li>Worked fully remote for six months during COVID-19.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Programmer</h3>
+        <p class="meta">PT. Murfa Surya Mahardika &middot; March 2016 – March 2019</p>
+        <ul>
+          <li>Developed application changes from user change requests.</li>
+          <li>Tuned SQL queries to speed up reports and page loads.</li>
+          <li>Handled application backups and synchronization to the Disaster Recovery Center (DRC) server.</li>
+          <li>Developed SIMKARI for the Attorney General's Office and mySimkari using Yii2.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Network Security &amp; Junior Programmer</h3>
+        <p class="meta">Universitas Pamulang &middot; January 2014 – March 2016</p>
+        <ul>
+          <li>Monitored website and network activity and configured Mikrotik routers and Linux servers.</li>
+          <li>Developed myUnpam, the student portal, and maintained the unpam.ac.id website.</li>
+          <li>Built an application to sync assessment data with PDDIKTI (Kopertis Region V).</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Junior Programmer &amp; Technical Support</h3>
+        <p class="meta">PT. Global Mega Vision &middot; January 2013 – October 2013</p>
+        <ul>
+          <li>Maintained temperature, water and voltage detection systems.</li>
+          <li>Built a server room monitoring system for water leaks and humidity.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill-row"><strong>Languages</strong><span>PHP, Go, Java, Python, JavaScript, TypeScript, HTML, CSS, C++, VB.Net</span></div>
+        <div class="skill-row"><strong>Frameworks</strong><span>Laravel, CodeIgniter, Yii 1 &amp; 2, Symfony 1, Django, Next.js, Nuxt.js, Svelte, Go (Gin), WebSocket</span></div>
+        <div class="skill-row"><strong>Databases</strong><span>MySQL, PostgreSQL, MariaDB, MongoDB, Oracle, Sybase, Neon PostgreSQL</span></div>
+        <div class="skill-row"><strong>Infrastructure</strong><span>Linux (Ubuntu, CentOS), Windows Server, Docker, AWS, Azure, Nginx, Cloudflare, PM2, Supervisor, Keycloak</span></div>
+        <div class="skill-row"><strong>DevOps &amp; Tools</strong><span>Git, GitHub Actions, Webhooks, Google Play Console, Firebase Cloud Messaging, Postman, Enterprise Architect (UML), Draw.io</span></div>
+        <div class="skill-row"><strong>Networking</strong><span>Mikrotik, Ubiquiti</span></div>
+        <div class="skill-row"><strong>Management</strong><span>Team leadership, IT infrastructure planning, network security, budgeting, ClickUp, Jira, Trello</span></div>
+        <div class="skill-row"><strong>AI tools</strong><span>Claude (coding), ChatGPT (research and information gathering)</span></div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="card">
+        <div class="edu-item">
+          <h3>Bachelor of Computer Science (S.Kom)</h3>
+          <span class="meta">2009 – 2013 &middot; GPA 3.12</span>
+        </div>
+        <p class="meta">Universitas Pamulang</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p style="margin-bottom:0.8rem;">I'm open to remote roles and have six months of full-time remote work experience. Notice period is one month.</p>
+      <div class="links">
+        <a href="mailto:erwinsupriyanto68@gmail.com">erwinsupriyanto68@gmail.com</a>
+        <a href="tel:+6285695679857">+62 856 9567 9857</a>
+        <a href="https://erwinsupriyanto.github.io/" target="_blank" rel="noopener">erwinsupriyanto.github.io</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>Erwin Supriyanto &middot; South Tangerang, Indonesia</p>
+    </footer>
+
+  </div>
+</body>
+</html>
